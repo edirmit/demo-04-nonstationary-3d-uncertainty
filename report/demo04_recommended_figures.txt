@@ -1,0 +1,12 @@
+Demo-04 Recommended Figures
+===================================
+
+1. report/figures/demo04_phase123_head_rmse.png
+2. report/figures/demo04_phase123_flow_error.png
+3. report/figures/demo04_phase123_prediction_std.png
+4. report/figures/demo04_phase123_reduction_percentages.png
+5. model/figures/phase2_sva/ies_sva_phi_progress.png
+6. model/figures/phase2_sva/ies_sva_prediction_uncertainty_intervals.png
+7. model/figures/phase3_structure_following/ies_sf_phi_progress.png
+8. model/figures/phase3_structure_following/ies_sf_prediction_uncertainty_intervals.png
+9. model/figures/phase3_structure_following/phase3_sf_real_001_kh_layer_04.png

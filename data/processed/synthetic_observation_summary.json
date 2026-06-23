@@ -1,0 +1,9 @@
+{
+  "n_observation_wells": 30,
+  "n_prediction_wells": 8,
+  "head_obs_min_m": 950.8985340081757,
+  "head_obs_max_m": 981.7361874528204,
+  "prediction_head_min_m": 951.6190855784868,
+  "prediction_head_max_m": 964.7231604899362,
+  "pit_drain_outflow_m3d": 7145.860577266227
+}

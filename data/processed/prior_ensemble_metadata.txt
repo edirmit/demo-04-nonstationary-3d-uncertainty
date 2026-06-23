@@ -1,0 +1,13 @@
+Demo-04 Prior Ensemble Metadata
+========================================
+
+Number of realizations: 80
+Number of parameters: 840
+Kh parameters: 420
+Kvmul parameters: 420
+Random seed: 202606
+
+Parameterization:
+  kh: Kh_new = Kh_base * 10 ** kh_log10_multiplier
+  kvmul: Kvmul_new = Kvmul_base * 10 ** kvmul_log10_multiplier
+  kv: Kv_new = Kh_new * Kvmul_new

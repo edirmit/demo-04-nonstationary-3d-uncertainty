@@ -1,0 +1,52 @@
+==========================================================================================
+MF62VTK1A CHD boundary export
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf62vtk1a.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+model_chd.vtk
+y
+model.chd
+begin period
+end period
+3
+1
+chd_head
+r
+-999
+r
+
+
+
+--- STDOUT ---
+ 
+ Program MF62VTK1A writes a "legacy" VTK file based on a MODFLOW6 binary grid 
+   output file and, optionally, associated node data.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter name for VTK output file: 
+ Record scalar data in VTK file?  [y/n]: 
+ Enter model input file #1 (<Enter> if no more):    Enter starting text for data table:    Enter finishing text for data table:    How many data columns in table? 
+   For a DIS grid, the minimum number of table columns is 4.
+   Try again.
+
+   How many data columns in table? 
+   For a DIS grid, the minimum number of table columns is 4.
+   Try again.
+
+   How many data columns in table?    How many data columns in table?    How many data columns in table? 
+   For a DIS grid, the minimum number of table columns is 4.
+   Try again.
+
+   How many data columns in table?    How many data columns in table?    How many data columns in table? 
+
+
+--- STDERR ---
+An endfile record was detected in a READ statement (unit= 5).
+ Error occurs at or near line 452 of _MAIN__   
+
+
+--- RETURN CODE: 12 ---

@@ -1,0 +1,408 @@
+time,elapsed_seconds,message
+16:20:49,0.0001602,PEST++ performance logger started
+16:20:49,0.0016349,starting to process control file
+16:20:49,0.0247186,finished processing control file
+16:20:49,0.0177414,starting basic model IO error checking
+16:20:49,0.0041892,finished basic model IO error checking
+16:20:49,0.002425,initializing
+16:20:49,0.0002924,using glm algorithm
+16:20:49,0.0002176,using REDSVD for truncated svd solve
+16:20:49,0.0001736,maxsing: 10000000
+16:20:49,0.0001119,eigthresh:  1e-06
+16:20:49,0.0001104,initializing localizer
+16:20:49,0.0001257,not using localization
+16:20:49,0.0021392,using lambda multipliers: 
+16:20:49,9.35e-05,using lambda scaling factors: 
+16:20:49,6.74e-05,acceptable phi factor:  1.05
+16:20:49,6.22e-05,lambda increase factor:  10
+16:20:49,0.0002867,lambda decrease factor:  0.75
+16:20:49,0.000112,max run fail:  1
+16:20:49,0.0017692,sanity_check warnings
+16:20:49,0.0004628,noptmax > 3, this is a lot of iterations for an ensemble method...
+16:20:49,0.0002545,continuing initialization...
+16:20:49,0.0001796,initializing prior parameter covariance matrix
+16:20:49,2.72e-05,initializing parcov
+16:20:49,0.0021866,parcov loaded  from parameter bounds, using par_sigma_range 4
+16:20:49,0.0013645,initializing observation noise covariance matrix
+16:20:49,0.0008653,obscov loaded  from observation weights
+16:20:49,0.0002235,using reg_factor:  0
+16:20:49,2.35e-05,processing par csv demo04_sf_prior_par_ensemble.csv
+16:20:49,6.64e-05,loading par ensemble from csv file demo04_sf_prior_par_ensemble.csv
+16:20:50,0.0680542,not using prior parameter covariance matrix scaling
+16:20:50,0.0002107,NOTE: no obs-noise-specific options have been passed, resetting to `ies_no_noise` to true
+16:20:50,0.0004397,initializing no-noise observation ensemble of :  80
+16:20:50,0.0006461,setting weights ensemble from control file weights
+16:20:50,0.0119289,saved weight ensemble to  demo04_ies_sf.weights.csv
+16:20:50,3.89e-05,checking for denormal values in weights ensemble
+16:20:50,0.0002103,adding 'base' parameter values to ensemble
+16:20:50,0.001802,adding 'base' observation values to ensemble
+16:20:50,0.0005335,adding 'base' weight values to weight ensemble
+16:20:50,0.0001894,resetting obs + noise ensemble real names to parameter ensemble real names
+16:20:50,0.0001613,checking for denormal values in pe
+16:20:50,0.0730525,saved initial parameter ensemble to  demo04_ies_sf.0.par.csv
+16:20:50,7.05e-05,checking for denormal values in obs + noise ensemble
+16:20:50,0.0103828,saved obs+noise observation ensemble (obsval + noise realizations) to  demo04_ies_sf.obs+noise.csv
+16:20:50,9.87e-05,using subset in lambda testing, percentage of realizations used in subset testing:  10
+16:20:50,0.0001977,subset how:  RANDOM
+16:20:50,0.0018286,centering on ensemble mean vector
+16:20:50,2.97e-05,running initial ensemble
+16:20:50,0.0002115,running initial ensemble of size 80
+16:20:50,5e-05,queuing 80 runs
+16:20:50,0.0582377,making runs
+16:25:46,296.517,processing runs
+16:25:46,0.033238,saved initial obs ensemble to demo04_ies_sf.0.obs.csv
+16:25:46,0.0446981,calc pre-drop phi
+16:25:46,0.0061933,pre-drop initial phi summary
+16:25:46,0.0043831,checking for prior-data conflict
+16:25:46,0.0011398,calc initial phi
+16:25:46,0.0009092,initial phi summary
+16:25:46,0.0028659,current lambda: 10
+16:25:46,0.0002471,initialization complete
+16:25:46,0.0005433,starting solve for iteration: 1
+16:25:46,2.7e-05,starting solve for iteration: 1
+16:25:46,0.0002422,current lambda:  10
+16:25:46,4.6e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+16:25:46,1.26e-05,reordering variables in pe
+16:25:46,0.001451,preparing EnsembleSolver
+16:25:46,0.0011227,starting calcs for glm factor 1
+16:25:46,2.76e-05,see .log file for more details
+16:25:46,0.0160079,finished calcs for: 1
+16:25:46,0.000703,starting calcs for glm factor 10
+16:25:46,5.07e-05,see .log file for more details
+16:25:46,0.0192601,finished calcs for: 10
+16:25:46,0.0003694,starting calcs for glm factor 100
+16:25:46,0.0001233,see .log file for more details
+16:25:46,0.0168944,finished calcs for: 100
+16:25:46,0.0003085,running upgrade ensembles
+16:25:46,2.96e-05,queuing 9 ensembles
+16:25:46,0.0018872,subset idx:pe real name:  0:REAL_001, 10:REAL_011, 11:REAL_012, 20:REAL_021, 40:REAL_041, 62:REAL_063, 64:REAL_065, 79:BASE, 
+16:25:46,0.0002968,subset idx:oe real name:  0:REAL_001, 10:REAL_011, 11:REAL_012, 20:REAL_021, 40:REAL_041, 62:REAL_063, 64:REAL_065, 79:BASE, 
+16:25:46,0.0745891,making runs
+16:30:11,264.296,processing runs
+16:30:11,0.0125376,evaluating upgrade ensembles
+16:30:11,0.0002098,last mean:  1510.7
+16:30:11,0.0001752,last stdev:  1083.33
+16:30:11,0.0004957,phi summary for lambda, scale fac:
+16:30:11,0.000342,phi summary for lambda, scale fac:
+16:30:11,0.0003083,phi summary for lambda, scale fac:
+16:30:11,0.0002628,phi summary for lambda, scale fac:
+16:30:11,0.0002508,phi summary for lambda, scale fac:
+16:30:11,0.0002574,phi summary for lambda, scale fac:
+16:30:11,0.0002478,phi summary for lambda, scale fac:
+16:30:11,0.000248,phi summary for lambda, scale fac:
+16:30:11,0.0002401,phi summary for lambda, scale fac:
+16:30:11,0.0027676,phi summary for best lambda, scale fac: 
+16:30:11,0.0006728,running remaining realizations for best lambda, scale:
+16:30:11,2.04e-05,dropping subset idxs from remaining_pe_lam
+16:30:11,0.0003182,dropping subset idxs from remaining_oe_lam
+16:30:11,6.29e-05,queuing 72 runs
+16:30:11,0.0744253,making runs
+16:34:51,280.346,processing runs
+16:34:51,0.0082382,assembling ensembles
+16:34:51,0.0017747,updating phi
+16:34:51,0.0006023,phi summary for entire ensemble using lambda,scale_fac 
+16:34:51,0.0006766,last best mean phi * acceptable phi factor:  1586.23
+16:34:51,0.0001561,current best mean phi:  33.2299
+16:34:51,7.63e-05,updating parameter ensemble
+16:34:51,9.4e-06,updating parameter ensemble
+16:34:51,0.0005591,updating lambda to  0.75
+16:34:51,0.144144,phi-based termination criteria check
+16:34:51,0.000193,phiredstp:  0.01
+16:34:51,9.08e-05,nphistp:  3
+16:34:51,0.0001076,nphinored (also used for consecutive bad lambda cycles):  3
+16:34:51,7.95e-05,best mean phi sequence: 
+16:34:51,0.000165,best phi yet:  33.2299
+16:34:51,9.18e-05,number of consecutive bad lambda testing cycles:  0
+16:34:51,0.0001182,number of iterations satisfying phiredstp criteria:  1
+16:34:51,0.0001098,number of iterations since best yet mean phi:  0
+16:34:51,0.0002081,starting solve for iteration: 2
+16:34:51,2.19e-05,starting solve for iteration: 2
+16:34:51,7.3e-05,current lambda:  0.75
+16:34:51,2.22e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+16:34:51,9.1e-06,reordering variables in pe
+16:34:51,0.0012825,preparing EnsembleSolver
+16:34:51,0.0009661,starting calcs for glm factor 0.075
+16:34:51,3.87e-05,see .log file for more details
+16:34:51,0.0172833,finished calcs for: 0.075
+16:34:51,0.000176,starting calcs for glm factor 0.75
+16:34:51,2.61e-05,see .log file for more details
+16:34:51,0.0170487,finished calcs for: 0.75
+16:34:51,9.75e-05,starting calcs for glm factor 7.5
+16:34:51,1.75e-05,see .log file for more details
+16:34:51,0.0163652,finished calcs for: 7.5
+16:34:51,0.0002313,running upgrade ensembles
+16:34:51,2.63e-05,queuing 9 ensembles
+16:34:51,0.002063,subset idx:pe real name:  1:REAL_011, 7:BASE, 23:REAL_019, 30:REAL_027, 31:REAL_028, 55:REAL_053, 56:REAL_054, 79:REAL_079, 
+16:34:51,8.39e-05,subset idx:oe real name:  1:REAL_011, 7:BASE, 23:REAL_019, 30:REAL_027, 31:REAL_028, 55:REAL_053, 56:REAL_054, 79:REAL_079, 
+16:34:51,0.0643507,making runs
+16:39:36,284.814,processing runs
+16:39:36,0.0281948,evaluating upgrade ensembles
+16:39:36,0.0002636,last mean:  33.2299
+16:39:36,0.0002931,last stdev:  15.2135
+16:39:36,0.0009046,phi summary for lambda, scale fac:
+16:39:36,0.0014671,phi summary for lambda, scale fac:
+16:39:36,0.000399,phi summary for lambda, scale fac:
+16:39:36,0.0003574,phi summary for lambda, scale fac:
+16:39:36,0.0003667,phi summary for lambda, scale fac:
+16:39:36,0.0003569,phi summary for lambda, scale fac:
+16:39:36,0.000429,phi summary for lambda, scale fac:
+16:39:36,0.000343,phi summary for lambda, scale fac:
+16:39:36,0.000333,phi summary for lambda, scale fac:
+16:39:36,0.0057165,phi summary for best lambda, scale fac: 
+16:39:36,0.0009615,running remaining realizations for best lambda, scale:
+16:39:36,4.66e-05,dropping subset idxs from remaining_pe_lam
+16:39:36,0.0007352,dropping subset idxs from remaining_oe_lam
+16:39:36,9.64e-05,queuing 72 runs
+16:39:36,0.075397,making runs
+16:44:00,263.573,processing runs
+16:44:00,0.005408,assembling ensembles
+16:44:00,0.0007466,updating phi
+16:44:00,0.0004605,phi summary for entire ensemble using lambda,scale_fac 
+16:44:00,0.0010708,last best mean phi * acceptable phi factor:  34.8914
+16:44:00,0.0001214,current best mean phi:  11.4452
+16:44:00,0.0001583,updating parameter ensemble
+16:44:00,1.16e-05,updating parameter ensemble
+16:44:00,0.0003401,updating lambda to  0.05625
+16:44:00,0.109001,phi-based termination criteria check
+16:44:00,0.0001174,phiredstp:  0.01
+16:44:00,0.0001584,nphistp:  3
+16:44:00,0.0001426,nphinored (also used for consecutive bad lambda cycles):  3
+16:44:00,0.0001599,best mean phi sequence: 
+16:44:00,0.0001319,best phi yet:  11.4452
+16:44:00,0.0001991,number of consecutive bad lambda testing cycles:  0
+16:44:00,0.0001214,number of iterations satisfying phiredstp criteria:  1
+16:44:00,0.0001014,number of iterations since best yet mean phi:  0
+16:44:00,0.0002155,starting solve for iteration: 3
+16:44:00,1.94e-05,starting solve for iteration: 3
+16:44:00,9.56e-05,current lambda:  0.05625
+16:44:00,2.61e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+16:44:00,1.15e-05,reordering variables in pe
+16:44:00,0.0012955,preparing EnsembleSolver
+16:44:00,0.0008437,starting calcs for glm factor 0.005625
+16:44:00,3.23e-05,see .log file for more details
+16:44:00,0.0128432,finished calcs for: 0.005625
+16:44:00,0.0001662,starting calcs for glm factor 0.05625
+16:44:00,3.07e-05,see .log file for more details
+16:44:00,0.0085023,finished calcs for: 0.05625
+16:44:00,0.0001773,starting calcs for glm factor 0.5625
+16:44:00,2.02e-05,see .log file for more details
+16:44:00,0.0079609,finished calcs for: 0.5625
+16:44:00,0.0001666,running upgrade ensembles
+16:44:00,1.93e-05,queuing 9 ensembles
+16:44:00,0.0028306,subset idx:pe real name:  0:REAL_011, 1:BASE, 2:REAL_019, 32:REAL_024, 35:REAL_029, 36:REAL_030, 47:REAL_042, 73:REAL_072, 
+16:44:00,0.0001557,subset idx:oe real name:  0:REAL_011, 1:BASE, 2:REAL_019, 32:REAL_024, 35:REAL_029, 36:REAL_030, 47:REAL_042, 73:REAL_072, 
+16:44:00,0.0480193,making runs
+16:47:08,188.223,processing runs
+16:47:08,0.0082624,evaluating upgrade ensembles
+16:47:08,6.86e-05,last mean:  11.4452
+16:47:08,4.23e-05,last stdev:  2.8252
+16:47:08,0.0003077,phi summary for lambda, scale fac:
+16:47:08,0.0002146,phi summary for lambda, scale fac:
+16:47:08,0.0001861,phi summary for lambda, scale fac:
+16:47:08,0.0001781,phi summary for lambda, scale fac:
+16:47:08,0.0001715,phi summary for lambda, scale fac:
+16:47:08,0.0001712,phi summary for lambda, scale fac:
+16:47:08,0.0001716,phi summary for lambda, scale fac:
+16:47:08,0.000184,phi summary for lambda, scale fac:
+16:47:08,0.0001707,phi summary for lambda, scale fac:
+16:47:08,0.0021182,phi summary for best lambda, scale fac: 
+16:47:08,0.0004015,running remaining realizations for best lambda, scale:
+16:47:08,1.49e-05,dropping subset idxs from remaining_pe_lam
+16:47:08,0.0002244,dropping subset idxs from remaining_oe_lam
+16:47:08,4.75e-05,queuing 72 runs
+16:47:08,0.039571,making runs
+16:50:19,190.942,processing runs
+16:50:19,0.0046477,assembling ensembles
+16:50:19,0.000848,updating phi
+16:50:19,0.0003678,phi summary for entire ensemble using lambda,scale_fac 
+16:50:19,0.0005093,last best mean phi * acceptable phi factor:  12.0175
+16:50:19,5.11e-05,current best mean phi:  8.06454
+16:50:19,9.47e-05,updating parameter ensemble
+16:50:19,1.55e-05,updating parameter ensemble
+16:50:19,0.0002533,updating lambda to  0.00421875
+16:50:19,0.0733587,phi-based termination criteria check
+16:50:19,8.95e-05,phiredstp:  0.01
+16:50:19,4.94e-05,nphistp:  3
+16:50:19,0.0001051,nphinored (also used for consecutive bad lambda cycles):  3
+16:50:19,7.85e-05,best mean phi sequence: 
+16:50:19,4.5e-05,best phi yet:  8.06454
+16:50:19,4.89e-05,number of consecutive bad lambda testing cycles:  0
+16:50:19,8.5e-05,number of iterations satisfying phiredstp criteria:  1
+16:50:19,7.38e-05,number of iterations since best yet mean phi:  0
+16:50:19,0.0001592,starting solve for iteration: 4
+16:50:19,1.49e-05,starting solve for iteration: 4
+16:50:19,6.39e-05,current lambda:  0.00421875
+16:50:19,1.56e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+16:50:19,6.2e-06,reordering variables in pe
+16:50:19,0.0007378,preparing EnsembleSolver
+16:50:19,0.000553,starting calcs for glm factor 0.000421875
+16:50:19,1.61e-05,see .log file for more details
+16:50:19,0.0075265,finished calcs for: 0.000421875
+16:50:19,9.9e-05,starting calcs for glm factor 0.00421875
+16:50:19,2.04e-05,see .log file for more details
+16:50:19,0.0093506,finished calcs for: 0.00421875
+16:50:19,0.0001002,starting calcs for glm factor 0.0421875
+16:50:19,1.74e-05,see .log file for more details
+16:50:19,0.0086404,finished calcs for: 0.0421875
+16:50:19,0.0002018,running upgrade ensembles
+16:50:19,1.62e-05,queuing 9 ensembles
+16:50:19,0.0010361,subset idx:pe real name:  1:BASE, 9:REAL_028, 10:REAL_053, 18:REAL_065, 27:REAL_010, 38:REAL_026, 54:REAL_048, 72:REAL_070, 
+16:50:19,0.0001262,subset idx:oe real name:  1:BASE, 9:REAL_028, 10:REAL_053, 18:REAL_065, 27:REAL_010, 38:REAL_026, 54:REAL_048, 72:REAL_070, 
+16:50:20,0.0475046,making runs
+16:53:54,214.008,processing runs
+16:53:54,0.0090893,evaluating upgrade ensembles
+16:53:54,9.66e-05,last mean:  8.06454
+16:53:54,7.52e-05,last stdev:  2.02448
+16:53:54,0.0003579,phi summary for lambda, scale fac:
+16:53:54,0.0002398,phi summary for lambda, scale fac:
+16:53:54,0.0002096,phi summary for lambda, scale fac:
+16:53:54,0.0002137,phi summary for lambda, scale fac:
+16:53:54,0.0002061,phi summary for lambda, scale fac:
+16:53:54,0.0002498,phi summary for lambda, scale fac:
+16:53:54,0.0002504,phi summary for lambda, scale fac:
+16:53:54,0.0002073,phi summary for lambda, scale fac:
+16:53:54,0.0001977,phi summary for lambda, scale fac:
+16:53:54,0.0024003,phi summary for best lambda, scale fac: 
+16:53:54,0.000343,running remaining realizations for best lambda, scale:
+16:53:54,1.31e-05,dropping subset idxs from remaining_pe_lam
+16:53:54,0.0002306,dropping subset idxs from remaining_oe_lam
+16:53:54,5.41e-05,queuing 72 runs
+16:53:54,0.0518396,making runs
+16:57:06,192.254,processing runs
+16:57:06,0.0060104,assembling ensembles
+16:57:06,0.000752,updating phi
+16:57:06,0.0004093,phi summary for entire ensemble using lambda,scale_fac 
+16:57:06,0.0005925,last best mean phi * acceptable phi factor:  8.46777
+16:57:06,0.0001023,current best mean phi:  6.41533
+16:57:06,8.02e-05,updating parameter ensemble
+16:57:06,1.16e-05,updating parameter ensemble
+16:57:06,0.0002585,updating lambda to  0.000316406
+16:57:06,0.0844834,phi-based termination criteria check
+16:57:06,6.35e-05,phiredstp:  0.01
+16:57:06,6.51e-05,nphistp:  3
+16:57:06,9.75e-05,nphinored (also used for consecutive bad lambda cycles):  3
+16:57:06,0.0001348,best mean phi sequence: 
+16:57:06,0.0001106,best phi yet:  6.41533
+16:57:06,4.74e-05,number of consecutive bad lambda testing cycles:  0
+16:57:06,6.67e-05,number of iterations satisfying phiredstp criteria:  1
+16:57:06,4.46e-05,number of iterations since best yet mean phi:  0
+16:57:06,0.0002273,starting solve for iteration: 5
+16:57:06,1.29e-05,starting solve for iteration: 5
+16:57:06,6.04e-05,current lambda:  0.000316406
+16:57:06,2.02e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+16:57:06,6e-06,reordering variables in pe
+16:57:06,0.0007272,preparing EnsembleSolver
+16:57:06,0.0004655,starting calcs for glm factor 3.16406e-05
+16:57:06,2.01e-05,see .log file for more details
+16:57:06,0.0088224,finished calcs for: 3.16406e-05
+16:57:06,9.86e-05,starting calcs for glm factor 0.000316406
+16:57:06,1.94e-05,see .log file for more details
+16:57:06,0.0081792,finished calcs for: 0.000316406
+16:57:06,0.0001794,starting calcs for glm factor 0.00316406
+16:57:06,2.65e-05,see .log file for more details
+16:57:06,0.0081267,finished calcs for: 0.00316406
+16:57:06,0.0001857,running upgrade ensembles
+16:57:06,1.25e-05,queuing 9 ensembles
+16:57:06,0.0010523,subset idx:pe real name:  0:BASE, 5:REAL_026, 11:REAL_029, 19:REAL_012, 34:REAL_016, 39:REAL_023, 45:REAL_035, 47:REAL_037, 
+16:57:06,0.0001656,subset idx:oe real name:  0:BASE, 5:REAL_026, 11:REAL_029, 19:REAL_012, 34:REAL_016, 39:REAL_023, 45:REAL_035, 47:REAL_037, 
+16:57:06,0.0418635,making runs
+17:00:13,186.643,processing runs
+17:00:13,0.0158128,evaluating upgrade ensembles
+17:00:13,7.11e-05,last mean:  6.41533
+17:00:13,4.09e-05,last stdev:  1.74761
+17:00:13,0.0002987,phi summary for lambda, scale fac:
+17:00:13,0.0004338,phi summary for lambda, scale fac:
+17:00:13,0.0003077,phi summary for lambda, scale fac:
+17:00:13,0.0003108,phi summary for lambda, scale fac:
+17:00:13,0.0002734,phi summary for lambda, scale fac:
+17:00:13,0.0003301,phi summary for lambda, scale fac:
+17:00:13,0.000219,phi summary for lambda, scale fac:
+17:00:13,0.0001958,phi summary for lambda, scale fac:
+17:00:13,0.0001811,phi summary for lambda, scale fac:
+17:00:13,0.0023416,phi summary for best lambda, scale fac: 
+17:00:13,0.0002963,running remaining realizations for best lambda, scale:
+17:00:13,7.8e-06,dropping subset idxs from remaining_pe_lam
+17:00:13,0.0002183,dropping subset idxs from remaining_oe_lam
+17:00:13,4.75e-05,queuing 72 runs
+17:00:13,0.0503972,making runs
+17:03:18,185.665,processing runs
+17:03:18,0.0051533,assembling ensembles
+17:03:18,0.0007318,updating phi
+17:03:18,0.0004182,phi summary for entire ensemble using lambda,scale_fac 
+17:03:18,0.0005905,last best mean phi * acceptable phi factor:  6.7361
+17:03:18,0.0001239,current best mean phi:  5.4093
+17:03:18,0.0001101,updating parameter ensemble
+17:03:18,1.29e-05,updating parameter ensemble
+17:03:18,0.0002009,updating lambda to  2.37305e-05
+17:03:18,0.0754747,phi-based termination criteria check
+17:03:18,0.0001709,phiredstp:  0.01
+17:03:18,6.61e-05,nphistp:  3
+17:03:18,0.0001306,nphinored (also used for consecutive bad lambda cycles):  3
+17:03:18,0.0001073,best mean phi sequence: 
+17:03:18,0.0001828,best phi yet:  5.4093
+17:03:18,0.0001529,number of consecutive bad lambda testing cycles:  0
+17:03:18,0.0001047,number of iterations satisfying phiredstp criteria:  1
+17:03:18,7.7e-05,number of iterations since best yet mean phi:  0
+17:03:18,0.0002187,starting solve for iteration: 6
+17:03:18,1.39e-05,starting solve for iteration: 6
+17:03:18,7.64e-05,current lambda:  2.37305e-05
+17:03:18,1.77e-05,subset defined as a percentage of ensemble size, using 8 realizations for subset
+
+17:03:18,6.1e-06,reordering variables in pe
+17:03:18,0.0007081,preparing EnsembleSolver
+17:03:18,0.0004859,starting calcs for glm factor 2.37305e-06
+17:03:18,3.32e-05,see .log file for more details
+17:03:18,0.0104348,finished calcs for: 2.37305e-06
+17:03:18,8.97e-05,starting calcs for glm factor 2.37305e-05
+17:03:18,1.05e-05,see .log file for more details
+17:03:19,0.0088128,finished calcs for: 2.37305e-05
+17:03:19,0.0001698,starting calcs for glm factor 0.000237305
+17:03:19,1.76e-05,see .log file for more details
+17:03:19,0.0084357,finished calcs for: 0.000237305
+17:03:19,9.52e-05,running upgrade ensembles
+17:03:19,1.84e-05,queuing 9 ensembles
+17:03:19,0.0012234,subset idx:pe real name:  0:BASE, 8:REAL_028, 9:REAL_053, 14:REAL_011, 24:REAL_021, 42:REAL_025, 57:REAL_050, 65:REAL_060, 
+17:03:19,5.09e-05,subset idx:oe real name:  0:BASE, 8:REAL_028, 9:REAL_053, 14:REAL_011, 24:REAL_021, 42:REAL_025, 57:REAL_050, 65:REAL_060, 
+17:03:19,0.0463781,making runs
+17:06:24,185.23,processing runs
+17:06:24,0.0090658,evaluating upgrade ensembles
+17:06:24,6.65e-05,last mean:  5.4093
+17:06:24,4.42e-05,last stdev:  1.63809
+17:06:24,0.0005448,phi summary for lambda, scale fac:
+17:06:24,0.00029,phi summary for lambda, scale fac:
+17:06:24,0.0001977,phi summary for lambda, scale fac:
+17:06:24,0.0002084,phi summary for lambda, scale fac:
+17:06:24,0.0001844,phi summary for lambda, scale fac:
+17:06:24,0.000174,phi summary for lambda, scale fac:
+17:06:24,0.000174,phi summary for lambda, scale fac:
+17:06:24,0.0001726,phi summary for lambda, scale fac:
+17:06:24,0.000189,phi summary for lambda, scale fac:
+17:06:24,0.0021625,phi summary for best lambda, scale fac: 
+17:06:24,0.0003306,running remaining realizations for best lambda, scale:
+17:06:24,1.46e-05,dropping subset idxs from remaining_pe_lam
+17:06:24,0.0002336,dropping subset idxs from remaining_oe_lam
+17:06:24,4.57e-05,queuing 72 runs
+17:06:24,0.0391493,making runs
+17:09:32,187.686,processing runs
+17:09:32,0.0049331,assembling ensembles
+17:09:32,0.0007353,updating phi
+17:09:32,0.0004706,phi summary for entire ensemble using lambda,scale_fac 
+17:09:32,0.0007682,last best mean phi * acceptable phi factor:  5.67976
+17:09:32,0.0001151,current best mean phi:  4.71006
+17:09:32,0.000116,updating parameter ensemble
+17:09:32,8.3e-06,updating parameter ensemble
+17:09:32,0.0002633,updating lambda to  1.77979e-06
+17:09:32,0.100261,phi-based termination criteria check
+17:09:32,5.51e-05,phiredstp:  0.01
+17:09:32,3.63e-05,nphistp:  3
+17:09:32,4.36e-05,nphinored (also used for consecutive bad lambda cycles):  3
+17:09:32,5.95e-05,best mean phi sequence: 
+17:09:32,3.91e-05,best phi yet:  4.71006
+17:09:32,3.85e-05,number of consecutive bad lambda testing cycles:  0
+17:09:32,3.55e-05,number of iterations satisfying phiredstp criteria:  1
+17:09:32,6.06e-05,number of iterations since best yet mean phi:  0

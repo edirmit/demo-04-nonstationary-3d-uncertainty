@@ -1,0 +1,19 @@
+{
+  "n_pilot_points": 420,
+  "n_parameters": 840,
+  "n_kh_parameters": 420,
+  "n_kvmul_parameters": 420,
+  "pilot_points_by_zone": {
+    "host_rock": 326,
+    "regolith": 70,
+    "structure": 24
+  },
+  "parameters_by_group": {
+    "kvmul_host_rock": 326,
+    "kh_host_rock": 326,
+    "kvmul_regolith": 70,
+    "kh_regolith": 70,
+    "kh_structure": 24,
+    "kvmul_structure": 24
+  }
+}

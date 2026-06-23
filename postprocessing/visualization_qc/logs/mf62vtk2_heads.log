@@ -1,0 +1,29 @@
+==========================================================================================
+MF62VTK2 head VTK export
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf62vtk2.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+heads_all_layers.csv
+model_heads.vtk
+
+
+--- STDOUT ---
+ 
+ Program MF62VTK2 writes a "legacy" VTK file based on a MODFLOW6 binary grid 
+   output file and an MF6DEP2CSV-written CSV file.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter name of MF6DEP2CSV-produced CSV file to read: 
+ Enter name for VTK output file:  - reading file heads_all_layers.csv...
+ - file heads_all_layers.csv read ok.
+ - file model_heads.vtk written ok.
+
+
+--- STDERR ---
+
+
+--- RETURN CODE: 0 ---

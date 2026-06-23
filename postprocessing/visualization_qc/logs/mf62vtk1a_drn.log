@@ -1,0 +1,58 @@
+==========================================================================================
+MF62VTK1A DRN boundary export
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf62vtk1a.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+model_drn.vtk
+y
+model.drn
+begin period
+end period
+4
+1
+drn_elev
+r
+-999
+r
+drn_cond
+r
+-999
+r
+
+
+
+--- STDOUT ---
+ 
+ Program MF62VTK1A writes a "legacy" VTK file based on a MODFLOW6 binary grid 
+   output file and, optionally, associated node data.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter name for VTK output file: 
+ Record scalar data in VTK file?  [y/n]: 
+ Enter model input file #1 (<Enter> if no more):    Enter starting text for data table:    Enter finishing text for data table:    How many data columns in table?    In what column do cellid's begin? 
+   Enter label for data in column #4 (<Enter> if ignore):    Is this integer or real data? [i/r]:    Enter value for missing cells:    Add or replace values for duplicated cells [a/r]:  - 297 lines of data read from file model.drn.
+ 
+ Enter model input file #2 (<Enter> if no more): 
+ Cannot open file drn_cond  - try again.
+
+ Enter model input file #2 (<Enter> if no more): 
+ Cannot open file r  - try again.
+
+ Enter model input file #2 (<Enter> if no more): 
+ Cannot open file -999  - try again.
+
+ Enter model input file #2 (<Enter> if no more): 
+ Cannot open file r  - try again.
+
+ Enter model input file #2 (<Enter> if no more): 
+ - file model_drn.vtk written ok.
+
+
+--- STDERR ---
+
+
+--- RETURN CODE: 0 ---

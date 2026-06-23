@@ -1,0 +1,28 @@
+Demo-04 IES Fit by Group Summary
+========================================
+
+Group: flow_obs
+  n: 1
+  prior_rmse: 1422.8276
+  posterior_rmse: 130.7668
+  rmse_reduction_pct: 90.81
+  prior_mae: 1422.8276
+  posterior_mae: 130.7668
+  prior_bias: 1422.8276
+  posterior_bias: -130.7668
+
+Group: head_obs
+  n: 30
+  prior_rmse: 0.3987
+  posterior_rmse: 0.0447
+  rmse_reduction_pct: 88.78
+  prior_mae: 0.3304
+  posterior_mae: 0.0348
+  prior_bias: 0.3293
+  posterior_bias: -0.0188
+
+Prediction uncertainty:
+  n_predictions: 8
+  mean_prior_std: 0.9839
+  mean_posterior_std: 0.0870
+  mean_uncertainty_reduction_pct: 90.10

@@ -1,0 +1,32 @@
+==========================================================================================
+MF6DEP2CSV head export - all layers/all times
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf6dep2csv.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+model.hds
+heads_all_layers.csv
+a
+a
+
+
+--- STDOUT ---
+ 
+ Program MF6DEP2CSV records MODFLOW6-calculated system states in CSV format.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter binary MF6-generated dependent variable file: 
+ Enter name for CSV output file:  Record "HEAD" data for all model layers or just one? [a/o]:  Record "HEAD" data for all model output times or just one? [a/o]:  - pre-reading file model.hds...
+ - reading file model.hds...
+ - file model.hds read ok.
+ - writing file heads_all_layers.csv...
+ - file heads_all_layers.csv written ok.
+
+
+--- STDERR ---
+
+
+--- RETURN CODE: 0 ---

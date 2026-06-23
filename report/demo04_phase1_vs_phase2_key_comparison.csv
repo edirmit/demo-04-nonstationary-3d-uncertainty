@@ -1,0 +1,10 @@
+metric,unit,phase1,phase2_sva,interpretation,phase2_minus_phase1
+head_prior_rmse,m,0.398655425175223,0.1937519818977943,SVA prior starts closer to synthetic truth for heads.,-0.2049034432774287
+head_posterior_rmse,m,0.0447237461281475,0.0329953710430716,SVA posterior improves head fit.,-0.011728375085075904
+head_rmse_reduction_pct,%,88.78135269111418,82.97030527384389,Percentage reduction is lower because SVA prior is already better constrained.,-5.811047417270288
+flow_prior_error,m3/day,1422.8276227337738,357.7690477337728,SVA prior substantially improves drain/pit flow prior estimate.,-1065.058575000001
+flow_posterior_error,m3/day,130.7667772662271,0.933202266227454,SVA posterior gives a much better flow match.,-129.83357499999966
+flow_error_reduction_pct,%,90.80937316813008,99.73916070377282,SVA improves both prior and posterior flow behavior.,8.929787535642745
+prediction_prior_mean_std,m,0.9838807387504299,0.5017350582945104,SVA prior prediction spread is narrower because conceptual information constrains the prior.,-0.48214568045591955
+prediction_posterior_mean_std,m,0.08697532458584525,0.0930944534743768,Posterior prediction uncertainty is similar between approaches.,0.0061191288885315415
+prediction_uncertainty_reduction_pct,%,90.0995647165143,76.27808475384838,"Lower reduction percentage in SVA reflects a more informed prior, not poorer performance.",-13.821479962665919

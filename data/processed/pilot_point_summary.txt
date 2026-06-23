@@ -1,0 +1,20 @@
+Demo-04 Pilot Point Summary
+===================================
+
+Number of pilot points: 420
+Number of parameters: 840
+Kh parameters: 420
+Kvmul parameters: 420
+
+Pilot points by zone:
+  host_rock: 326
+  regolith: 70
+  structure: 24
+
+Parameters by group:
+  kvmul_host_rock: 326
+  kh_host_rock: 326
+  kvmul_regolith: 70
+  kh_regolith: 70
+  kh_structure: 24
+  kvmul_structure: 24

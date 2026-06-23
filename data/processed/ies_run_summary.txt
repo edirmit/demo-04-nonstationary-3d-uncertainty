@@ -1,0 +1,13 @@
+Demo-04 PESTPP-IES Run Summary
+========================================
+
+available_iterations: [0, 1, 2, 3, 4, 5, 6]
+last_iteration: 6
+n_prior_realizations: 50
+n_posterior_realizations: 50
+n_calibration_observations: 31
+n_predictions: 8
+prior_rmse: 255.54768583464295
+posterior_rmse: 23.48644773467284
+rmse_reduction_pct: 90.80936786495879
+mean_prediction_uncertainty_reduction_pct: 90.0995647165143

@@ -1,0 +1,2 @@
+name,obs_mean,obs_std,obs_min,obs_max,obs_stat_min,obs_stat_max,sim_mean,sim_std,sim_min,sim_max,sim_stat_min,sim_stat_max,distance
+h_ow_018,966.662,0,966.662,966.662,966.662,966.662,966.499,0.0603296,966.345,966.637,966.439,966.559,0.0244685

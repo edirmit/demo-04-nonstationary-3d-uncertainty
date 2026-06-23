@@ -1,0 +1,27 @@
+==========================================================================================
+MF62VTK 3D grid export
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf62vtk.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+model_grid.vtk
+n
+
+
+--- STDOUT ---
+ 
+ Program MF62VTK writes a "legacy" VTK file based on a MODFLOW6 binary grid 
+   output file and, optionally, associated node data.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter name for VTK output file: 
+ Record scalar data in VTK file?  [y/n]:  - file model_grid.vtk written ok.
+
+
+--- STDERR ---
+
+
+--- RETURN CODE: 0 ---

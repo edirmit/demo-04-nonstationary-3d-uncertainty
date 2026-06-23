@@ -1,0 +1,16 @@
+﻿name: demo04_nonstationary_uncertainty
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - pyyaml
+  - jupyter
+  - notebook
+  - pip
+  - pip:
+      - flopy
+      - pyemu

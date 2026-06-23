@@ -1,0 +1,9 @@
+well_id,x,y,screen_layer,use
+PW_001,700.0,525.0,4,prediction
+PW_002,900.0,675.0,4,prediction
+PW_003,1000.0,750.0,4,prediction
+PW_004,1100.0,825.0,4,prediction
+PW_005,1240.0,630.0,4,prediction
+PW_006,1360.0,900.0,4,prediction
+PW_007,1500.0,525.0,4,prediction
+PW_008,1600.0,1050.0,4,prediction

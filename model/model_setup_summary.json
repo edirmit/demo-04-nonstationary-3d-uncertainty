@@ -1,0 +1,25 @@
+{
+  "project": "demo_04_nonstationary_3d_uncertainty",
+  "model": {
+    "name": "demo04_mf6",
+    "nlay": 6,
+    "nrow": 60,
+    "ncol": 80,
+    "delr": 25.0,
+    "delc": 25.0,
+    "top": 1000.0,
+    "layer_thickness": 20.0,
+    "steady_state": true
+  },
+  "kh_min": 0.5,
+  "kh_max": 5.0,
+  "kh_mean": 1.1578819444444444,
+  "kv_min": 0.1,
+  "kv_max": 5.0,
+  "kv_mean": 0.49782638888888886,
+  "zone_counts": {
+    "host_rock": 22324,
+    "regolith": 4800,
+    "structure": 1676
+  }
+}

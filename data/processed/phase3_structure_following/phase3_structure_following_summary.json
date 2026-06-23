@@ -1,0 +1,11 @@
+{
+  "n_components": 9,
+  "n_realizations": 12,
+  "mean_structure_influence": 0.2712204619503272,
+  "max_structure_distance": 895.8794561770015,
+  "sf_ahmax_mean": 341.4317704464271,
+  "sf_ahmin_mean": 122.50360322802828,
+  "sf_avert_mean": 69.83425081453599,
+  "sf_sd_logkh_mean": 0.3278707473489107,
+  "sf_sd_logkvmul_mean": 0.13254645543403926
+}

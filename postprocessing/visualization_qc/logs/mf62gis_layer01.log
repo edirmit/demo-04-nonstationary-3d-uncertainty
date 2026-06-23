@@ -1,0 +1,32 @@
+==========================================================================================
+MF62GIS 2D grid export - layer 1
+==========================================================================================
+Executable : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\tools\pest_groundwater_utils\mf62gis.exe
+Working dir: C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+
+Input sent:
+model.grb
+1
+layer01_grid.bln
+layer01_grid
+
+
+
+--- STDOUT ---
+ 
+ Program MF62GIS writes a BLN file and MIF/MID files for a MODFLOW6 model.
+ 
+ Enter name of MODFLOW6 binary grid file:  - file model.grb read ok.
+ 
+ Enter layer number of interest: 
+ Enter name for BLN file (<Enter> if none): 
+ Enter filename base for MIF/MID files (<Enter> if none): 
+ Enter name of tabular data file (<Enter> if none):  - file layer01_grid.bln written ok.
+ - file layer01_grid.mif written ok.
+ - file layer01_grid.mid written ok.
+
+
+--- STDERR ---
+
+
+--- RETURN CODE: 0 ---

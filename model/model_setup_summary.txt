@@ -1,0 +1,16 @@
+Demo-04 MODFLOW 6 Model Setup Summary
+=============================================
+
+Model name: demo04_mf6
+Grid: 6 layers x 60 rows x 80 cols
+Cell size: 25.0 m x 25.0 m
+Top elevation: 1000.0 m
+Layer thickness: 20.0 m
+
+Kh min / mean / max: 0.5 / 1.158 / 5 m/day
+Kv min / mean / max: 0.1 / 0.4978 / 5 m/day
+
+Zone counts:
+  host_rock: 22324
+  regolith: 4800
+  structure: 1676

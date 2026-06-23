@@ -1,0 +1,8 @@
+MODFLOW 6 Visualization QC Export
+Timestamp    : 2026-06-22T15:43:24
+Project root : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty
+Model dir    : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\model\mf6
+Work dir     : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\postprocessing\visualization_qc\work
+GRB file     : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\model\mf6\demo04_mf6.dis.grb
+HDS file     : C:\Users\Emrah Asus\Documents\modflow_project\demo_04_nonstationary_3d_uncertainty\model\mf6\demo04_mf6.hds
+Layers       : [1, 2, 3]

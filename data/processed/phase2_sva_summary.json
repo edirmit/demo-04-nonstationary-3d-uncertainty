@@ -1,0 +1,21 @@
+{
+  "n_conceptual_points": 10,
+  "regions": {
+    "structure": 4,
+    "regolith": 3,
+    "host_rock": 3
+  },
+  "expected_kh_min": 0.5,
+  "expected_kh_mean": 1.1785416666666666,
+  "expected_kh_max": 5.000000000000002,
+  "sd_logkh_min": 0.19999999999999996,
+  "sd_logkh_mean": 0.2891527777777777,
+  "sd_logkh_max": 0.4000000000000002,
+  "ahmax_min": 19.999999999999993,
+  "ahmax_mean": 267.0388888888889,
+  "ahmax_max": 300.0000000000001,
+  "n_sva_realizations": 20,
+  "sva_kh_mean_min": 1.483666587845191,
+  "sva_kh_mean_mean": 1.497849687675842,
+  "sva_kh_mean_max": 1.5231607503224889
+}

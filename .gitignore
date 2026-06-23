@@ -1,0 +1,94 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# MODFLOW / binary model outputs
+*.hds
+*.hed
+*.cbc
+*.bud
+*.lst
+*.grb
+*.ucn
+*.zta
+*.bin
+
+# Executables and archives
+bin/
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+
+# Large numerical arrays
+*.npy
+*.npz
+
+# PEST++ heavy run outputs
+*.jcb
+*.rei
+*.res
+*.sen
+*.seo
+*.svd
+*.jac
+*.parb
+*.obf
+*.rns
+*.rec
+*.pcs.csv
+*.phi.*
+*.ipar
+*.iobj
+*.isen
+
+# PEST run folders - keep setup files only via exceptions below
+pest/ies/mf6_run/
+pest/ies_sva/mf6_run/
+pest/ies_sf/mf6_run/
+
+# Keep important project outputs
+!report/
+!report/**
+!model/figures/
+!model/figures/**/*.png
+!data/processed/*.csv
+!data/processed/*.txt
+!data/processed/*.json
+!config/
+!config/**
+!scripts/
+!scripts/**
+!README.md
+
+# Keep PEST setup files
+!pest/ies/*.pst
+!pest/ies/*.tpl
+!pest/ies/*.ins
+!pest/ies/model_forward.py
+!pest/ies/obs_and_prediction_definition.csv
+
+!pest/ies_sva/*.pst
+!pest/ies_sva/*.tpl
+!pest/ies_sva/*.ins
+!pest/ies_sva/model_forward.py
+!pest/ies_sva/obs_and_prediction_definition.csv
+
+!pest/ies_sf/*.pst
+!pest/ies_sf/*.tpl
+!pest/ies_sf/*.ins
+!pest/ies_sf/model_forward.py
+!pest/ies_sf/obs_and_prediction_definition.csv

@@ -1,0 +1,29 @@
+Demo-04 Phase 2 SVA Summary
+========================================
+
+Conceptual point sayisi: 10
+Conceptual point region dagilimi:
+  structure: 4
+  regolith: 3
+  host_rock: 3
+
+Spatially variable expected Kh:
+  min : 0.5 m/day
+  mean: 1.179 m/day
+  max : 5 m/day
+
+Spatially variable sd_logkh:
+  min : 0.2
+  mean: 0.2892
+  max : 0.4
+
+Spatially variable ahmax:
+  min : 20 m
+  mean: 267 m
+  max : 300 m
+
+SVA realization summary:
+  n_realizations: 20
+  kh_mean_min   : 1.484 m/day
+  kh_mean_mean  : 1.498 m/day
+  kh_mean_max   : 1.523 m/day

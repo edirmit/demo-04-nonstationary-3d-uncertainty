@@ -1,0 +1,4 @@
+metric_group,metric,phase1_value,phase2_sva_value,phase2_minus_phase1
+flow_obs,rmse_reduction_pct,90.80937316813008,99.73916070377282,8.929787535642745
+head_obs,rmse_reduction_pct,88.78135269111418,82.97030527384389,-5.811047417270288
+prediction_head,mean_uncertainty_reduction_pct,90.0995647165143,76.27808475384838,-13.821479962665919

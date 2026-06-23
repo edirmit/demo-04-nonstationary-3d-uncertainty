@@ -1,0 +1,14 @@
+Demo-04 Phase 2 SVA-IES Run Summary
+=============================================
+
+available_iterations: [0, 1, 2, 3, 4, 5, 6]
+last_iteration: 6
+n_prior_realizations: 80
+n_posterior_realizations: 80
+n_calibration_observations: 31
+n_predictions: 8
+head_obs_posterior_rmse: 0.03299537104307161
+head_obs_rmse_reduction_pct: 82.97030527384389
+flow_obs_posterior_rmse: 0.933202266227454
+flow_obs_rmse_reduction_pct: 99.73916070377282
+mean_prediction_uncertainty_reduction_pct: 76.27808475384838

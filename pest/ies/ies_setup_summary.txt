@@ -1,0 +1,13 @@
+Demo-04 PESTPP-IES Setup Summary
+========================================
+
+PST file: demo04_ies.pst
+Number of parameters: 840
+Total observations/predictions: 39
+Nonzero-weight observations: 31
+Zero-weight predictions: 8
+
+Observation groups:
+  head_obs: 30
+  prediction_head: 8
+  flow_obs: 1

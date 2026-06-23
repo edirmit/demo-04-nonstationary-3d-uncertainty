@@ -1,0 +1,16 @@
+{
+  "n_realizations": 80,
+  "n_parameters": 840,
+  "n_kh_parameters": 420,
+  "n_kvmul_parameters": 420,
+  "random_seed": 202606,
+  "parameterization": {
+    "kh": "Kh_new = Kh_base * 10 ** kh_log10_multiplier",
+    "kvmul": "Kvmul_new = Kvmul_base * 10 ** kvmul_log10_multiplier",
+    "kv": "Kv_new = Kh_new * Kvmul_new"
+  },
+  "ies_settings_from_config": {
+    "n_realizations": 80,
+    "n_iterations": 6
+  }
+}

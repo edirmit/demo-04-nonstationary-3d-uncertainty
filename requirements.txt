@@ -1,0 +1,9 @@
+﻿flopy
+pyemu
+numpy
+pandas
+matplotlib
+scipy
+pyyaml
+jupyter
+notebook

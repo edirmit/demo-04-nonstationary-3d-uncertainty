@@ -1,0 +1,33 @@
+Demo-04 Phase 3A Structure-Following Anisotropy Summary
+=================================================================
+
+Structure component sayisi: 9
+Realization sayisi        : 12
+
+Mean structure influence  : 0.2712
+Max structure distance    : 895.88 m
+Mean sf_ahmax             : 341.43 m
+Mean sf_ahmin             : 122.50 m
+Mean sf_avert             : 69.83 m
+Mean sf_sd_logkh          : 0.3279
+Mean sf_sd_logkvmul       : 0.1325
+
+Structure components:
+ component_id  layer  layer_one_based  n_cells  x_mean  y_mean  bearing  x_min  x_max  y_min  y_max
+            1      1                2      240   912.5   750.0      0.0  862.5  962.5  162.5 1337.5
+            2      2                3      240   937.5   750.0      0.0  887.5  987.5  162.5 1337.5
+            3      2                3      136  1225.0   725.0      0.0 1187.5 1262.5  312.5 1137.5
+            4      3                4      240   962.5   750.0      0.0  912.5 1012.5  162.5 1337.5
+            5      3                4      102  1212.5   725.0      0.0 1187.5 1237.5  312.5 1137.5
+            6      4                5      240   962.5   750.0      0.0  912.5 1012.5  162.5 1337.5
+            7      4                5      136  1200.0   725.0      0.0 1162.5 1237.5  312.5 1137.5
+            8      5                6      240   987.5   750.0      0.0  937.5 1037.5  162.5 1337.5
+            9      5                6      102  1187.5   725.0      0.0 1162.5 1212.5  312.5 1137.5
+
+Realization summary head:
+  real_name   kh_min  kh_mean  kh_max  kvmul_min  kvmul_mean  kvmul_max   kv_min  kv_mean  kv_max
+sf_real_001 0.025374 1.593443    50.0   0.035859    0.279497   5.000000 0.004943 0.802183    50.0
+sf_real_002 0.007165 1.596137    50.0   0.046155    0.280168   4.238763 0.000870 0.797527    50.0
+sf_real_003 0.014101 1.611211    50.0   0.049262    0.278346   5.000000 0.001632 0.806490    50.0
+sf_real_004 0.002000 1.612085    50.0   0.067389    0.280137   5.000000 0.000500 0.820035    50.0
+sf_real_005 0.018622 1.595638    50.0   0.020986    0.282251   5.000000 0.004278 0.793767    50.0

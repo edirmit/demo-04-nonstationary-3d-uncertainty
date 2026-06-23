@@ -1,0 +1,12 @@
+{
+  "pst_file": "C:\\Users\\Emrah Asus\\Documents\\modflow_project\\demo_04_nonstationary_3d_uncertainty\\pest\\ies\\demo04_ies.pst",
+  "n_parameters": 840,
+  "n_observations_total": 39,
+  "n_nonzero_weight_observations": 31,
+  "n_zero_weight_predictions": 8,
+  "observation_groups": {
+    "head_obs": 30,
+    "prediction_head": 8,
+    "flow_obs": 1
+  }
+}

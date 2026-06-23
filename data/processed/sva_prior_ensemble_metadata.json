@@ -1,0 +1,6 @@
+{
+  "n_realizations": 80,
+  "n_parameters": 840,
+  "ensemble_file": "C:\\Users\\Emrah Asus\\Documents\\modflow_project\\demo_04_nonstationary_3d_uncertainty\\pest\\prior_ensemble\\demo04_sva_prior_par_ensemble.csv",
+  "description": "SVA conceptual-point based prior parameter ensemble for PESTPP-IES"
+}

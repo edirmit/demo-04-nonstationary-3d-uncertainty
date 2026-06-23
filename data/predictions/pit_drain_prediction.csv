@@ -1,0 +1,2 @@
+prediction_name,budget_record,raw_drain_sum_m3d,pit_drain_outflow_m3d,available_budget_records
+pit_drain_outflow_m3d,DRN,-7145.860577266227,7145.860577266227,"['FLOW-JA-FACE', 'DATA-SPDIS', 'DATA-SAT', 'WEL', 'DRN', 'RCHA', 'CHD']"

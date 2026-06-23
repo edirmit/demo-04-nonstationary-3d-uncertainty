@@ -1,0 +1,34 @@
+{
+  "available_iterations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "last_iteration": 6,
+  "n_prior_realizations": 80,
+  "n_posterior_realizations": 80,
+  "n_calibration_observations": 31,
+  "n_predictions": 8,
+  "head_obs_posterior_rmse": 0.034666101080725056,
+  "head_obs_rmse_reduction_pct": 74.49658536596857,
+  "flow_obs_posterior_rmse": 22.020077266226508,
+  "flow_obs_rmse_reduction_pct": 94.77881472763853,
+  "mean_prediction_prior_std": 0.655556160282345,
+  "mean_prediction_posterior_std": 0.11100046624178084,
+  "mean_prediction_uncertainty_reduction_pct": 78.04795320818344,
+  "initial_phi_mean_from_csv": 1510.7,
+  "final_phi_mean_from_csv": 4.71006,
+  "phi_mean_sequence_from_csv": [
+    1510.7,
+    33.2299,
+    11.4452,
+    8.06454,
+    6.41533,
+    5.4093,
+    4.71006
+  ]
+}

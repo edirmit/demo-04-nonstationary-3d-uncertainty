@@ -1,0 +1,37 @@
+﻿# Demo-04 model configuration
+
+project:
+  name: demo_04_nonstationary_3d_uncertainty
+  description: MODFLOW 6 + PESTPP-IES non-stationary 3D uncertainty demo
+
+model:
+  name: demo04_mf6
+  nlay: 6
+  nrow: 60
+  ncol: 80
+  delr: 25.0
+  delc: 25.0
+  top: 1000.0
+  layer_thickness: 20.0
+  steady_state: true
+
+hydraulic_properties:
+  host_kh: 0.5
+  regolith_kh: 3.0
+  structure_kh: 5.0
+  host_kv_ratio: 0.2
+  regolith_kv_ratio: 0.3
+  structure_kv_ratio: 1.0
+
+stresses:
+  pumping_rate_m3d: -1500.0
+  recharge_m_per_day: 0.00015
+
+observations:
+  n_head_obs: 30
+  n_prediction_wells: 8
+  head_noise_std_m: 0.15
+
+ies:
+  n_realizations: 80
+  n_iterations: 6
